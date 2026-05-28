@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/flowforge-logo.svg" alt="FlowForge logo" width="720">
+</p>
+
 # FlowForge
 
 FlowForge is a lightweight Java workflow orchestration engine inspired by Temporal, Camunda, and AWS Step Functions. It is intentionally smaller than those systems, but it demonstrates production-style backend design: Spring Boot, clean service boundaries, PostgreSQL persistence, Flyway migrations, async workers, retries, tenant scoping, audit logs, OpenAPI, Actuator, Docker Compose, and Testcontainers.
